@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment files
+.env
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+
+# Python build files
+*.egg-info/
+dist/
+build/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# ML / Data
+ml_training/data/
+ml_training/checkpoints/
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Models
+# Remove below line if you want model uploaded to GitHub
+# backend/models/*.h5
+# backend/models/*.keras
+
+!backend/models/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Deployment
+.vercel/
+.render/
+
+# Coverage
+coverage/
+htmlcov/
+
+# Temp
+temp/
+tmp/

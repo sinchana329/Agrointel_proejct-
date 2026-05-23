@@ -1,0 +1,26 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background:
+    radial-gradient(circle at 20% 80%, rgba(107, 143, 94, 0.25), transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(196, 165, 116, 0.35), transparent 45%),
+    linear-gradient(165deg, var(--cream), var(--sand));
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-card h1 {
+  color: var(--soil);
+}
+
+.auth-switch {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
